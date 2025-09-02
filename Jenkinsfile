@@ -12,8 +12,6 @@ pipeline {
                 git url: 'https://github.com/BNaveenChan/Upgrad_Capstone.git', branch: 'main'
             }
         }
-    }
-    stages {
         stage('Deploy to AWS and Azure') {
             steps {
                 script {
